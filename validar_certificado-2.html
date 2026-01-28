@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Validar Certificado</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      text-align: justify;
+    }
+    .info {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px 24px;
+    }
+    .item {
+      font-size: 15px;
+    }
+    .label {
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 13px;
+      color: #666;
+    }
+    @media (max-width: 600px) {
+      .info {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Validar Certificado</h1>
+    <p>
+      Certificamos que o aluno abaixo concluiu com sucesso seu curso e obteve aprovação
+      com nota satisfatória na nossa avaliação.
+    </p>
+
+    <div class="info">
+      <div class="item"><span class="label">Nome:</span> Brunno Henrik Cunha Silva</div>
+      <div class="item"><span class="label">CPF:</span> 029.014.675-55</div>
+      <div class="item"><span class="label">Data de Conclusão:</span> 09/01/2025</div>
+      <div class="item"><span class="label">Curso:</span> Capacitação</div>
+      <div class="item"><span class="label">Carga Horária:</span> 900 horas</div>
+      <div class="item"><span class="label">Tipo:</span> Capacitação</div>
+      <div class="item"><span class="label">Frequência:</span> 100%</div>
+      <div class="item"><span class="label">Aproveitamento:</span> 90%</div>
+    </div>
+
+    <footer>
+      Documento válido para fins de comprovação.
+    </footer>
+  </div>
+</body>
+</html>
